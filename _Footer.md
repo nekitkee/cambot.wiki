@@ -1,0 +1,1 @@
+If you want to deploy the project, you have to install all required python libraries and create new telegram bot. Replace TOKEN string in config file with your own.
